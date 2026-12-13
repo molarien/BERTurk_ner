@@ -1,5 +1,6 @@
 
 berturk_ner/
+!README.md
 
 __pycache__/
 *.pyc
